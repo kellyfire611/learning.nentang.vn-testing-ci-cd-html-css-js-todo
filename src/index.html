@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI CI/CD TODO</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="todo-app" aria-labelledby="app-title">
+        <header class="app-header">
+          <p class="eyebrow">Kiểm thử thông minh với AI trong CI/CD</p>
+          <h1 id="app-title">TODO List</h1>
+          <p class="subtitle">Ứng dụng mẫu HTML, CSS, JavaScript thuần để thực hành unit test, E2E test và GitHub Actions.</p>
+        </header>
+
+        <form class="todo-form" data-testid="todo-form">
+          <label class="sr-only" for="todo-input">Tên công việc</label>
+          <input
+            id="todo-input"
+            data-testid="todo-input"
+            type="text"
+            autocomplete="off"
+            placeholder="Nhập công việc mới..."
+          />
+          <button type="submit" data-testid="add-todo-button">Thêm</button>
+        </form>
+        <p class="form-error" data-testid="todo-error" role="alert" aria-live="polite"></p>
+
+        <div class="toolbar" aria-label="Bộ lọc công việc">
+          <button class="filter-button is-active" type="button" data-filter="all" data-testid="filter-all">Tất cả</button>
+          <button class="filter-button" type="button" data-filter="active" data-testid="filter-active">Chưa hoàn thành</button>
+          <button class="filter-button" type="button" data-filter="completed" data-testid="filter-completed">Đã hoàn thành</button>
+        </div>
+
+        <div class="summary" data-testid="active-count">0 công việc chưa hoàn thành</div>
+
+        <ul class="todo-list" data-testid="todo-list" aria-label="Danh sách công việc"></ul>
+
+        <p class="empty-state" data-testid="empty-state">Chưa có công việc nào.</p>
+      </section>
+    </main>
+
+    <script type="module" src="./js/app.js"></script>
+  </body>
+</html>
