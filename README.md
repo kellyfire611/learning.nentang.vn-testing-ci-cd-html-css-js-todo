@@ -112,3 +112,15 @@ Xem thư mục `docs`:
 - `docs/04-e2e-test-playwright.md`: viết E2E test với Playwright
 - `docs/05-ci-github-actions.md`: tự động hóa kiểm thử bằng GitHub Actions
 - `docs/06-thuc-hanh-ai-testing.md`: dùng AI để sinh test và review code
+- `docs/07-tai-lieu-excel-pptx.md`: hướng dẫn dùng workbook test case và slide PPTX
+
+## Tài liệu Excel và PPTX
+
+- `docs/test-cases-todo-cicd.xlsx`: bộ test case dạng Excel gồm traceability, functional test, unit test, E2E test, CI/CD test, checklist, bug template và prompt AI.
+- `docs/slides-todo-testing-cicd.pptx`: slide lý thuyết và thực hành theo từng buổi.
+
+Nếu cần cập nhật lại 2 file Office, chạy:
+
+```bash
+python scripts/generate_training_assets.py
+```
